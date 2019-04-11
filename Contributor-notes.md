@@ -13,6 +13,7 @@ To submit a pull request to the PcAux project:
 * Create a feature branch (preferably named in accordance to the bug/feature you are addressing). 
 * Make the necessary change in your user fork of PcAux and push the changes to your feature branch. 
 * Check that the package still works after you have made your changes using either `R CMD check` or `devtools::check()`
-* Submit a pull request to the main PcAux repository by proposing to merge your fork's feature branch to the development branch of PcAux (please reference the issue number you are addressing). 
+* Submit a pull request to the main PcAux repository by proposing to merge your fork's feature branch to the development branch of PcAux.
+* When you make your pull request, please make certain that it addresses _only_ _one_ issue. Make sure to reference the issue number you are addressing, as well. 
 * A PcAux team member will review your pull request and likely make comments or ask for additional changes. 
 * Once all of the changes have been approved, the reviewing PcAux team member will merge the pull request to the development branch of PcAux.  
